@@ -5,8 +5,11 @@
 本项目 fork 自 [Mo3ter/tim-windows-dark-mode](https://github.com/Mo3ter/tim-windows-dark-mode)，在其基础深色方案之上扩展了经典主题、深色匹配主题与若干界面精修。原理、格式与踩坑记录见 [`docs/`](docs/)。
 
 > 本项目不是腾讯官方项目，为vibe coding所得，不包含 TIM 安装包、原始 DLL 或任何腾讯素材。请自行保留从本机 TIM 提取的原始备份。
-### 尚不清楚改工具是否会导致账号封禁，不过就笔者对使用TIM的经验来说，腾讯官方对TIM的涉及管理很少，笔者曾使用过其他的修改TIM工具软件也从未导致账号封禁，账号封禁概率较小
+> 尚不清楚此工具是否会导致账号封禁，不过就笔者对使用TIM的经验来说，腾讯官方对TIM的涉及管理很少，笔者曾使用过其他的修改TIM工具软件也从未导致账号封禁，账号封禁概率应该较小，如遇到账号封禁情况立马停止使用该工具
 ---
+<img width="1627" height="967" alt="image" src="https://github.com/user-attachments/assets/de7fa0c6-a3ca-4e1a-a510-96cecd4a6119" />
+
+
 
 ## 这个 fork 增加了什么
 
