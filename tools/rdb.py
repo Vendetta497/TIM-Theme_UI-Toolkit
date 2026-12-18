@@ -70,10 +70,11 @@ def cmd_unpack(path, outdir):
     print("unpacked %d items to %s" % (len(items), outdir))
 
 
-def cmd_pack(src, dst, manifest=None):
+def cmd_pack(src, dst, manifest=None, extra=None):
     """Pack every file under src into an rdb. If manifest (a previously unpacked
     rdb) is given, the item list and order are taken from it so that the output
-    keeps the exact same layout."""
+    keeps the exact same layout.  extra = [(archive_name, bytes), ...] appends
+    additional entries (e.g. generated background images)."""
     items = []
     if manifest:
         old, hs, ns, count, total = read_items(manifest)
@@ -91,6 +92,13 @@ def cmd_pack(src, dst, manifest=None):
         full = os.path.join(src, name.replace("\\", os.sep))
         with open(full, "rb") as f:
             items.append((name, f.read()))
+    if extra:
+        existing = {n for n, _ in items}
+        for name, payload in extra:
+            if name in existing:
+                items = [(n, payload if n == name else p) for n, p in items]
+            else:
+                items.append((name, payload))
 
     table = bytearray()
     blob = bytearray()

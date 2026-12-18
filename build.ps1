@@ -26,8 +26,12 @@ $tools  = Join-Path $Work "tools"
 $srcD   = Join-Path $Work "src"
 $outD   = Join-Path $Work "out"
 $bakD   = Join-Path $Work "backup"
-$resDir = Join-Path $TimDir "Resource.3.5.0.22149"
 $binDir = Join-Path $TimDir "Bin"
+# 自动探测 Resource.* 目录（兼容 3.5.0.22149 / 3.5.1.22172 等版本）
+$resDir = Get-ChildItem $TimDir -Directory -Filter "Resource.*" |
+    Sort-Object Name -Descending | Select-Object -First 1 -ExpandProperty FullName
+if (-not $resDir) { throw "找不到 Resource.* 目录: $TimDir" }
+Write-Host ("使用资源目录: {0}" -f $resDir)
 $env:PYTHONWARNINGS = "ignore"
 
 function Stop-Tim {

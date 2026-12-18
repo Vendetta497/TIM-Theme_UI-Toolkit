@@ -1,7 +1,13 @@
 # build artefacts / extracted resources - never publish TIM's own files
 src/
+src_dark/
+src_light/
+src_orig_check/
 out/
+out_classic/
 backup/
+tmp_orig/
+before-*/
 origp/
 datascan/
 verify/
@@ -16,6 +22,21 @@ rt/
 *.gft
 *.gmd
 *.exe
+
+# local machine state: absolute paths, usernames, running logs
+current_theme.state
+pending_theme.state
+switch.lock
+theme_switch.log
+
+# scratch / superseded scripts and one-off previews
+*.bak
+*.bak_*
+*.broken_*
+tools/test_bg.py
+tools/_mbg.py
+preview_*.png
+rev_toast_misc.png
 
 # screenshots may contain other people's messages/avatars
 shots/

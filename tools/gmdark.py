@@ -47,6 +47,11 @@ OVERRIDE = {
     ("newchatframe_tim.xml_ChatFrameContent.gmd", "clrFrom", 0xFFF5F6F7): 0xFF1E1E1F,
     # 左侧会话列表    -> RGB(47,47,48)   (原值 0xFF141414)
     ("unify.xml_UnifyPanel.gmd", "clrFrom", 0xFF141414): 0xFF2F2F30,
+    # 聊天区底部「新消息预览条」(FrmPreviewMsg) -> RGB(38,52,74) 深蓝灰
+    # 原背景 0xFFD2E2FF 饱和度 > 26，会被 surface 规则跳过，需明确指定；
+    # 同时锁住其白字，避免裸 color=白 被 decide_kind 当作 surface 压暗。
+    ("groupchatframe.xml_frmpreviewmsg.gmd", "clrFrom", 0xFFD2E2FF): 0xFF26344A,
+    ("groupchatframe.xml_frmpreviewmsg.gmd", "color", 0xFFFFFFFF): 0xFFFFFFFF,
 }
 # 后备规则：(文件名, 属性名) 不带原值 -> 该属性的所有记录
 OVERRIDE_ANY = {}
