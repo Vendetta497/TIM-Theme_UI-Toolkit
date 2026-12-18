@@ -1,12 +1,10 @@
-# TIM-Theme_UI-Toolkit | TIM 深色模式
-
-# TIM Theme Toolkit | TIM 主题工具箱
+# TIM Theme_UI Toolkit | TIM 主题工具箱
 
 一套针对 **Windows 版 TIM** 的主题改造脚本集合：经典浅色雪花主题、深色主题，以及资源配置覆盖不到的界面细节补丁（例如把深色模式下的底部「新消息预览条」改暗）。
 
 本项目 fork 自 [Mo3ter/tim-windows-dark-mode](https://github.com/Mo3ter/tim-windows-dark-mode)，在其基础深色方案之上扩展了经典主题、深色匹配主题与若干界面精修。原理、格式与踩坑记录见 [`docs/`](docs/)。
 
-> 本项目不是腾讯官方项目，不包含 TIM 安装包、原始 DLL 或任何腾讯素材。请自行保留从本机 TIM 提取的原始备份。
+> 本项目不是腾讯官方项目，为vibe coding所得，不包含 TIM 安装包、原始 DLL 或任何腾讯素材。请自行保留从本机 TIM 提取的原始备份。
 
 ---
 
