@@ -13,6 +13,8 @@
 深色模式
 <img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0d43b24e-9863-496c-b9b4-46d9d79f0456" />
 
+参考了远古版本（大约2.3）的TIM以及Telegram的界面
+<img width="1637" height="960" alt="image" src="https://github.com/user-attachments/assets/684bac3d-bcd0-4fea-95a0-7decbddd717c" />
 
 
 ## 这个 fork 增加了什么
